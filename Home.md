@@ -1,1 +1,3 @@
-Welcome to the simplify-cli wiki!
+Welcome! Get started with simplify-cli in three easy steps.
+
+
